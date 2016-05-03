@@ -1,4 +1,4 @@
 # Developer Guide
-[Start/#start]
+[[Start|Guide#start]]
 
 ## Start
